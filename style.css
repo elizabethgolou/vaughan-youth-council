@@ -2959,7 +2959,7 @@ body.dark header {
 }
 
 .site-brand {
-    padding: 6px 12px;
+    padding: 6px 16px 6px 12px;
     border-radius: 10px;
     box-shadow: none;
 }
@@ -2967,6 +2967,10 @@ body.dark header {
 .site-brand:hover {
     transform: none;
     box-shadow: none;
+}
+
+.site-title {
+    gap: 16px;
 }
 
 .site-logo {
@@ -3175,7 +3179,7 @@ body.dark .site-footer {
     isolation: isolate;
     overflow: hidden;
     background:
-        linear-gradient(90deg, rgba(20, 47, 71, 0.62), rgba(20, 47, 71, 0.34)),
+        linear-gradient(90deg, rgba(16, 36, 54, 0.78), rgba(16, 36, 54, 0.68)),
         url("/ninosouza-people-4050698.jpg") center 55% / cover no-repeat;
 }
 
@@ -3217,6 +3221,11 @@ body.dark .site-footer {
 .home-hero .button {
     position: relative;
     z-index: 1;
+}
+
+.home-hero h2,
+.home-hero p {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
 .home-hero h2::after {
@@ -3272,8 +3281,9 @@ body.dark .site-footer {
 
 .home-involvement .home-link-list a {
     position: relative;
-    min-height: 132px;
+    min-height: 110px;
     padding: 22px 44px 22px 22px;
+    justify-content: center;
     border: 1px solid rgba(26, 64, 96, 0.12);
     border-left: 4px solid #99db43;
     border-radius: 12px;
