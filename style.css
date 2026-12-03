@@ -3230,6 +3230,20 @@ body.dark .site-footer {
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
+.home-hero p {
+    max-width: 62ch;
+    padding: 14px 22px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    background: rgba(8, 24, 38, 0.68);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    color: #fff;
+    font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+    font-weight: 600;
+    line-height: 1.55;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
 .home-hero h2::after {
     content: "";
     display: block;
