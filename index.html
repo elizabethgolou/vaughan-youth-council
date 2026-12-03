@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vaughan Youth Council</title>
+    <link rel="canonical" href="https://vaughanyouthcouncil.ca/">
+    <link rel="icon" type="image/png" href="/VaughanYouthCouncil.png">
+    <script>
+        if (window.location.pathname === "/index.html") {
+            window.location.replace("/" + window.location.search + window.location.hash);
+        }
+    </script>
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -26,7 +33,7 @@
     <button id="menu-toggle">☰</button>
     <nav>
         <button id="dark-toggle">🌙</button>
-        <a href="index.html" class="active">Home</a>
+        <a href="/" class="active">Home</a>
         <a href="about.html">About</a>
         <div class="nav-dropdown">
             <a href="initiatives.html">Initiatives</a>
