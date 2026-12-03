@@ -3178,6 +3178,8 @@ body.dark .site-footer {
 .home-hero {
     isolation: isolate;
     overflow: hidden;
+    min-height: 100vh;
+    min-height: 100svh;
     background:
         linear-gradient(90deg, rgba(16, 36, 54, 0.78), rgba(16, 36, 54, 0.68)),
         url("/ninosouza-people-4050698.jpg") center 55% / cover no-repeat;
@@ -3408,4 +3410,21 @@ body.dark .home-involvement .home-link-list strong {
     .home-involvement .home-link-list {
         grid-template-columns: 1fr;
     }
+}
+
+.home-page.reveal-ready .section-fade,
+.home-page.reveal-ready .card {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.home-page.reveal-ready .section-fade.visible,
+.home-page.reveal-ready .card.visible {
+    opacity: 1;
+    transform: none;
+}
+
+.home-page.reveal-ready .card.visible:hover {
+    transform: translateY(-4px);
 }

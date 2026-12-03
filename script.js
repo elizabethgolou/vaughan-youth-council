@@ -109,15 +109,20 @@ if (eventMapDialog && eventMapTrigger && eventMapClose && eventMapImage) {
 // SCROLL-TRIGGERED ANIMATIONS (cards, sections)
 const animatedElements = document.querySelectorAll('.card, .section-fade');
 
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-        }
-    });
-}, { threshold: 0.15 });
+if ('IntersectionObserver' in window) {
+    document.body.classList.add('reveal-ready');
 
-animatedElements.forEach(el => observer.observe(el));
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    animatedElements.forEach(el => observer.observe(el));
+}
 
 // IMAGE CAROUSEL
 const carouselStage = document.querySelector('.carousel-stage');
