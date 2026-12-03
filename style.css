@@ -3175,8 +3175,8 @@ body.dark .site-footer {
     isolation: isolate;
     overflow: hidden;
     background:
-        radial-gradient(ellipse at 82% 18%, rgba(74, 133, 182, 0.42), transparent 34%),
-        linear-gradient(115deg, #142f47 0%, #1a4060 58%, #245477 100%);
+        linear-gradient(90deg, rgba(20, 47, 71, 0.62), rgba(20, 47, 71, 0.34)),
+        url("/ninosouza-people-4050698.jpg") center 55% / cover no-repeat;
 }
 
 .home-hero::before,
@@ -3240,6 +3240,101 @@ body.dark .site-footer {
     background: #b3e779;
 }
 
+.home-involvement {
+    background: #edf1ed;
+}
+
+.home-involvement h2 {
+    margin-bottom: 14px;
+}
+
+.home-involvement h2::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    margin: 14px auto 0;
+    border-radius: 3px;
+    background: #99db43;
+}
+
+.home-involvement .home-section-lede {
+    max-width: 56ch;
+    margin: 0 auto 36px;
+    color: #50606c;
+    font-size: 1.05rem;
+}
+
+.home-involvement .home-link-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.home-involvement .home-link-list a {
+    position: relative;
+    min-height: 132px;
+    padding: 22px 44px 22px 22px;
+    border: 1px solid rgba(26, 64, 96, 0.12);
+    border-left: 4px solid #99db43;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(26, 64, 96, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.home-involvement .home-link-list a::after {
+    content: "→";
+    position: absolute;
+    top: 20px;
+    right: 18px;
+    color: #4a85b6;
+    font-size: 1.2rem;
+    transition: transform 0.2s ease;
+}
+
+.home-involvement .home-link-list a:hover,
+.home-involvement .home-link-list a:focus-visible {
+    transform: translateY(-3px);
+    border-color: rgba(74, 133, 182, 0.34);
+    box-shadow: 0 10px 24px rgba(26, 64, 96, 0.1);
+}
+
+.home-involvement .home-link-list a:hover::after,
+.home-involvement .home-link-list a:focus-visible::after {
+    transform: translateX(3px);
+}
+
+.home-involvement .home-link-list strong {
+    color: #1a4060;
+    font-size: 1.08rem;
+    line-height: 1.3;
+}
+
+.home-involvement .home-link-list span {
+    color: #50606c;
+    line-height: 1.55;
+}
+
+body.dark .home-involvement {
+    background: #122332;
+}
+
+body.dark .home-involvement .home-section-lede,
+body.dark .home-involvement .home-link-list span {
+    color: #c7d4df;
+}
+
+body.dark .home-involvement .home-link-list a {
+    border-color: rgba(153, 219, 67, 0.2);
+    border-left-color: #99db43;
+    background: #142635;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+}
+
+body.dark .home-involvement .home-link-list strong {
+    color: #f4f7fb;
+}
+
 @media (max-width: 900px) {
     header {
         padding: 14px 5%;
@@ -3284,6 +3379,10 @@ body.dark .site-footer {
         right: 12%;
         top: 12%;
     }
+
+    .home-involvement .home-link-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -3292,5 +3391,11 @@ body.dark .site-footer {
     *::after {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 520px) {
+    .home-involvement .home-link-list {
+        grid-template-columns: 1fr;
     }
 }
