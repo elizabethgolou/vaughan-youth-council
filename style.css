@@ -3078,9 +3078,9 @@ section h2::before {
 }
 
 .feature-media img.who-we-are-image {
-    object-position: left center;
+    object-position: center center;
     transform: scale(1.8);
-    transform-origin: left center;
+    transform-origin: center center;
 }
 
 .about-photo,
