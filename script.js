@@ -34,6 +34,24 @@ if (menuToggle && nav) {
     });
 }
 
+const newsletterDialog = document.querySelector('#newsletter-dialog');
+const newsletterDialogClose = document.querySelector('.newsletter-dialog-close');
+const newsletterDialogKey = 'vyc-newsletter-popup-seen';
+
+if (newsletterDialog && newsletterDialog.showModal && !localStorage.getItem(newsletterDialogKey)) {
+    localStorage.setItem(newsletterDialogKey, 'true');
+    window.setTimeout(() => newsletterDialog.showModal(), 600);
+}
+
+if (newsletterDialog && newsletterDialogClose) {
+    newsletterDialogClose.addEventListener('click', () => newsletterDialog.close());
+    newsletterDialog.addEventListener('click', event => {
+        if (event.target === newsletterDialog) {
+            newsletterDialog.close();
+        }
+    });
+}
+
 const eventMapDialog = document.querySelector('#event-map-dialog');
 const eventMapTrigger = document.querySelector('.event-map-trigger');
 const eventMapClose = document.querySelector('.event-map-close');
